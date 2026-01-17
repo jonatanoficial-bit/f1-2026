@@ -1,0 +1,102 @@
+[
+  {
+    "id": "RB",
+    "name": "Oracle Red Bull Racing",
+    "car": "assets/cars/rb.png",
+    "logo": "assets/logos/rb.png",
+    "principal": {"name": "Christian Horner", "photo": "assets/managers_real/horner.png"},
+    "drivers": ["VER", "PER"],
+    "rating": 98,
+    "budget": 600
+  },
+  {
+    "id": "MER",
+    "name": "Mercedes-AMG Petronas F1 Team",
+    "car": "assets/cars/mercedes.png",
+    "logo": "assets/logos/mercedes.png",
+    "principal": {"name": "Toto Wolff", "photo": "assets/managers_real/wolff.png"},
+    "drivers": ["HAM", "RUS"],
+    "rating": 94,
+    "budget": 550
+  },
+  {
+    "id": "FER",
+    "name": "Scuderia Ferrari",
+    "car": "assets/cars/ferrari.png",
+    "logo": "assets/logos/ferrari.png",
+    "principal": {"name": "Frédéric Vasseur", "photo": "assets/managers_real/vasseur.png"},
+    "drivers": ["LEC", "SAI"],
+    "rating": 92,
+    "budget": 530
+  },
+  {
+    "id": "MCL",
+    "name": "McLaren F1 Team",
+    "car": "assets/cars/mclaren.png",
+    "logo": "assets/logos/mclaren.png",
+    "principal": {"name": "Andrea Stella", "photo": "assets/managers_real/stella.png"},
+    "drivers": ["NOR", "PIA"],
+    "rating": 91,
+    "budget": 520
+  },
+  {
+    "id": "AST",
+    "name": "Aston Martin Aramco F1 Team",
+    "car": "assets/cars/aston_martin.png",
+    "logo": "assets/logos/aston_martin.png",
+    "principal": {"name": "Mike Krack", "photo": "assets/managers_real/krack.png"},
+    "drivers": ["ALO", "STR"],
+    "rating": 88,
+    "budget": 480
+  },
+  {
+    "id": "ALP",
+    "name": "BWT Alpine F1 Team",
+    "car": "assets/cars/alpine.png",
+    "logo": "assets/logos/alpine.png",
+    "principal": {"name": "Laurent Mekies", "photo": "assets/managers_real/mekies.png"},
+    "drivers": ["OCO", "GAS", "DOO"],
+    "rating": 85,
+    "budget": 450
+  },
+  {
+    "id": "HAA",
+    "name": "Haas F1 Team",
+    "car": "assets/cars/haas.png",
+    "logo": "assets/logos/haas.png",
+    "principal": {"name": "Ayao Komatsu", "photo": "assets/managers_real/komatsu.png"},
+    "drivers": ["HUL", "MAG", "ANT"],
+    "rating": 78,
+    "budget": 350
+  },
+  {
+    "id": "WIL",
+    "name": "Williams Racing",
+    "car": "assets/cars/williams.png",
+    "logo": "assets/logos/williams.png",
+    "principal": {"name": "James Vowles", "photo": "assets/managers_real/vowles.png"},
+    "drivers": ["ALB", "SAR"],
+    "rating": 75,
+    "budget": 300
+  },
+  {
+    "id": "SAU",
+    "name": "Stake F1 Team Sauber",
+    "car": "assets/cars/sauber.png",
+    "logo": "assets/logos/sauber.png",
+    "principal": {"name": "Alessandro Alunni Bravi", "photo": "assets/managers_real/alunni.png"},
+    "drivers": ["BOT", "ZHO"],
+    "rating": 80,
+    "budget": 380
+  },
+  {
+    "id": "RBH",
+    "name": "Visa Cash App RB Team",
+    "car": "assets/cars/red_bull.png",
+    "logo": "assets/logos/red_bull.png",
+    "principal": {"name": "Peter Bayer", "photo": "assets/managers_real/images.png"},
+    "drivers": ["TSU", "LAW", "HAD"],
+    "rating": 82,
+    "budget": 400
+  }
+]

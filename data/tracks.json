@@ -1,0 +1,13 @@
+[
+  {"id":"bahrain","name":"Bahrain International Circuit","country":"bh","laps":57,"length":5.412,"svg":"assets/tracks/bahrain.svg"},
+  {"id":"jeddah","name":"Jeddah Corniche Circuit","country":"sa","laps":50,"length":6.174,"svg":"assets/tracks/saudiarabia.svg"},
+  {"id":"australia","name":"Albert Park Circuit","country":"au","laps":58,"length":5.278,"svg":"assets/tracks/australia.svg"},
+  {"id":"italy","name":"Autodromo Nazionale Monza","country":"it","laps":53,"length":5.793,"svg":"assets/tracks/italy.svg"},
+  {"id":"monaco","name":"Circuit de Monaco","country":"mc","laps":78,"length":3.337,"svg":"assets/tracks/monaco.svg"},
+  {"id":"canada","name":"Circuit Gilles Villeneuve","country":"ca","laps":70,"length":4.361,"svg":"assets/tracks/canada.svg"},
+  {"id":"britain","name":"Silverstone Circuit","country":"gb","laps":52,"length":5.891,"svg":"assets/tracks/britain.svg"},
+  {"id":"japan","name":"Suzuka Circuit","country":"jp","laps":53,"length":5.807,"svg":"assets/tracks/japan.svg"},
+  {"id":"usa","name":"Circuit of the Americas","country":"us","laps":56,"length":5.513,"svg":"assets/tracks/usa.svg"},
+  {"id":"brazil","name":"Autódromo José Carlos Pace","country":"br","laps":71,"length":4.309,"svg":"assets/tracks/sao_paulo.svg"},
+  {"id":"qatar","name":"Lusail International Circuit","country":"qa","laps":57,"length":5.38,"svg":"assets/tracks/qatar.svg"}
+]

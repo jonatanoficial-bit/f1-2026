@@ -1,0 +1,12 @@
+[
+  {"id":"eng1","name":"Maria Souza","role":"Race Engineer","rating":90,"salary":5},
+  {"id":"eng2","name":"James Miller","role":"Race Engineer","rating":85,"salary":4},
+  {"id":"str1","name":"Sophia Wang","role":"Strategist","rating":92,"salary":6},
+  {"id":"str2","name":"Luca Rossi","role":"Strategist","rating":87,"salary":5},
+  {"id":"pit1","name":"Carlos Gomez","role":"Pit Crew Chief","rating":88,"salary":4},
+  {"id":"pit2","name":"Tara Lee","role":"Pit Crew Chief","rating":83,"salary":3},
+  {"id":"aero1","name":"Hiro Tanaka","role":"Aerodynamicist","rating":91,"salary":6},
+  {"id":"aero2","name":"Ana Silva","role":"Aerodynamicist","rating":86,"salary":5},
+  {"id":"mech1","name":"Bjorn Petersen","role":"Mechanic","rating":84,"salary":3},
+  {"id":"mech2","name":"Kevin Patel","role":"Mechanic","rating":79,"salary":2}
+]

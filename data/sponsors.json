@@ -1,0 +1,9 @@
+[
+  {"id":"oracle","name":"Oracle","base":50,"bonus_per_win":10,"logo":""},
+  {"id":"petronas","name":"Petronas","base":45,"bonus_per_win":8,"logo":""},
+  {"id":"santander","name":"Santander","base":40,"bonus_per_win":6,"logo":""},
+  {"id":"castrol","name":"Castrol","base":35,"bonus_per_win":5,"logo":""},
+  {"id":"redbull","name":"Red Bull","base":55,"bonus_per_win":12,"logo":""},
+  {"id":"dhl","name":"DHL","base":30,"bonus_per_win":4,"logo":""},
+  {"id":"pirelli","name":"Pirelli","base":25,"bonus_per_win":3,"logo":""}
+]
