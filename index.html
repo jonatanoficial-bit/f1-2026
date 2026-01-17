@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>F1 Manager 2025 – Vale Edition</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" href="assets/ui/capa_bg.png" as="image">
+  <link rel="preload" href="assets/ui/lobby_bg.png" as="image">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Cover Screen -->
+  <div id="cover" class="screen">
+    <img src="assets/ui/capa_bg.png" alt="Capa" class="background">
+    <div class="overlay">
+      <h1>F1 Manager 2025</h1>
+      <h2>Vale Edition</h2>
+      <button id="startBtn" class="primary">Iniciar Carreira</button>
+      <button id="continueBtn" class="secondary" style="display:none;">Continuar</button>
+    </div>
+  </div>
+
+  <!-- Manager Selection -->
+  <div id="managerSelect" class="screen hidden">
+    <img src="assets/ui/lobby_bg.png" alt="Fundo" class="background">
+    <div class="overlay">
+      <h2>Escolha seu Manager</h2>
+      <div class="manager-grid" id="managerGrid"></div>
+      <button id="managerConfirm" class="primary" disabled>Confirmar</button>
+    </div>
+  </div>
+
+  <!-- Team Selection -->
+  <div id="teamSelect" class="screen hidden">
+      <img src="assets/ui/lobby_bg.png" alt="Fundo" class="background">
+      <div class="overlay">
+        <h2>Escolha sua Equipe</h2>
+        <div class="team-grid" id="teamGrid"></div>
+        <button id="teamConfirm" class="primary" disabled>Confirmar</button>
+      </div>
+  </div>
+
+  <!-- Lobby -->
+  <div id="lobby" class="screen hidden">
+    <img src="assets/ui/lobby_bg.png" alt="Lobby" class="background">
+    <div class="top-bar">
+      <div id="teamInfo"></div>
+      <div id="budgetInfo"></div>
+      <button id="saveBtn" class="secondary small">Salvar</button>
+    </div>
+    <div class="lobby-menu" id="lobbyMenu">
+      <button class="menu-item" data-target="setupScreen">Oficina</button>
+      <button class="menu-item" data-target="staffScreen">Funcionários</button>
+      <button class="menu-item" data-target="sponsorScreen">Patrocínios</button>
+      <button class="menu-item" data-target="calendarScreen">Calendário</button>
+      <button class="menu-item" data-target="raceScreen">Iniciar Corrida</button>
+      <button class="menu-item" data-target="standingsScreen">Classificação</button>
+      <button class="menu-item" data-target="marketScreen">Mercado de Pilotos</button>
+    </div>
+  </div>
+
+  <!-- Setup Screen -->
+  <div id="setupScreen" class="screen hidden">
+    <img src="assets/ui/oficina_bg.png" alt="Oficina" class="background">
+    <div class="overlay">
+      <h2>Setup do Carro</h2>
+      <p>Ajuste os parâmetros para melhorar o desempenho nas corridas.</p>
+      <div class="slider-group">
+        <label>Motor: <span id="engineVal">0</span></label>
+        <input type="range" id="engineSlider" min="-5" max="5" step="1" value="0">
+      </div>
+      <div class="slider-group">
+        <label>Aerodinâmica: <span id="aeroVal">0</span></label>
+        <input type="range" id="aeroSlider" min="-5" max="5" step="1" value="0">
+      </div>
+      <div class="slider-group">
+        <label>Suspensão: <span id="suspVal">0</span></label>
+        <input type="range" id="suspSlider" min="-5" max="5" step="1" value="0">
+      </div>
+      <button class="primary" id="setupBack">Voltar</button>
+    </div>
+  </div>
+
+  <!-- Staff Screen -->
+  <div id="staffScreen" class="screen hidden">
+    <img src="assets/ui/funcionarios_bg.png" alt="Funcionários" class="background">
+    <div class="overlay">
+      <h2>Funcionários</h2>
+      <div id="staffList" class="list"></div>
+      <button class="primary" id="staffBack">Voltar</button>
+    </div>
+  </div>
+
+  <!-- Sponsor Screen -->
+  <div id="sponsorScreen" class="screen hidden">
+    <img src="assets/ui/patrocinio_bg.png" alt="Patrocínio" class="background">
+    <div class="overlay">
+      <h2>Patrocinadores</h2>
+      <div id="sponsorList" class="list"></div>
+      <button class="primary" id="sponsorBack">Voltar</button>
+    </div>
+  </div>
+
+  <!-- Calendar Screen -->
+  <div id="calendarScreen" class="screen hidden">
+    <img src="assets/ui/lobby_bg.png" alt="Calendário" class="background">
+    <div class="overlay">
+      <h2>Calendário</h2>
+      <div id="calendarList" class="list"></div>
+      <button class="primary" id="calendarBack">Voltar</button>
+    </div>
+  </div>
+
+  <!-- Race Screen -->
+  <div id="raceScreen" class="screen hidden">
+    <img src="assets/ui/lobby_bg.png" alt="Corrida" class="background">
+    <div class="overlay race-container">
+      <h2 id="raceTitle">Corrida</h2>
+      <div id="raceSvgContainer" class="track-holder"></div>
+      <div id="raceInfo" class="race-info"></div>
+      <button class="primary" id="raceBack">Voltar</button>
+    </div>
+  </div>
+
+  <!-- Standings Screen -->
+  <div id="standingsScreen" class="screen hidden">
+    <img src="assets/ui/podio_bg.png" alt="Classificação" class="background">
+    <div class="overlay">
+      <h2>Classificação do Campeonato</h2>
+      <div id="standingsDrivers" class="list"></div>
+      <div id="standingsTeams" class="list"></div>
+      <button class="primary" id="standingsBack">Voltar</button>
+    </div>
+  </div>
+
+  <!-- Market Screen (Drivers Market) -->
+  <div id="marketScreen" class="screen hidden">
+    <img src="assets/ui/mercado_bg.png" alt="Mercado" class="background">
+    <div class="overlay">
+      <h2>Mercado de Pilotos</h2>
+      <div id="marketList" class="list"></div>
+      <button class="primary" id="marketBack">Voltar</button>
+    </div>
+  </div>
+  
+</body>
+</html>
